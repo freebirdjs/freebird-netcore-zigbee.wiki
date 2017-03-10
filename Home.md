@@ -21,7 +21,7 @@
 
 ```js
 var Freebird = require('freebird'),
-    zbCore = require('freebird-netcore-zigbee')();
+    zbCore = require('freebird-netcore-zigbee')('/dev/ttyACM0');
 
 // Create the freebird server and register the freebird-netcore-zigbee to it
 var freebird = new Freebird([zbCore]);
@@ -54,6 +54,7 @@ The **freebird-netcore-zigbee** module exports a function `createZigbeeCore()` f
     - `sp` (_Object_): An optional object to [configure the seiralport](https://www.npmjs.com/package/serialport#serialport-path-options-opencallback). Default is `{ baudrate: 115200, rtscts: true }`.  
     - `net` (_Object_): An object to configure the network settings, and all properties in this object are optional. The descriptions are shown in the following table.  
     - `dbPath` (_String_): Set database file path, default is `__dirname + '/database/dev.db'`.
+3. `name` (_String_): The netcore name. A default name `'freebird-netcore-zigbee'` will be used if not given.  
 
 | Property           | Type    | Mandatory | Description                                                                                                                                                    | Default value                                                                                      |
 |--------------------|---------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
@@ -61,9 +62,8 @@ The **freebird-netcore-zigbee** module exports a function `createZigbeeCore()` f
 | channelList        | Array   | Optional  | Pick possible channels for your ZNP to start a PAN with. If only a single channel is given, ZNP will start a PAN with the channel you've picked.               | [ 11 ]                                                                                             |
 | precfgkey          | Array   | Optional  | This is for securing and un-securing packets. It must be an array with 16 uint8 integers.                                                                      | [ 0x01, 0x03, 0x05, 0x07, 0x09, 0x0B, 0x0D, 0x0F, 0x00, 0x02, 0x04, 0x06, 0x08, 0x0A, 0x0C, 0x0D ] |
 | precfgkeysEnable   | Boolean | Optional  | To distribute the security key to all devices in the network or not.                                                                                           | true                                                                                               |
-| startoptClearState | Boolean | Optional  | If this option is set, the device will clear its previous network state. This is typically used during application development.                                | false 
+| startoptClearState | Boolean | Optional  | If this option is set, the device will clear its previous network state. This is typically used during application development.                                | false                                                                                              |  
 
-3. `name` (_String_): The netcore name. A default name `'freebird-netcore-zigbee'` will be used if not given.  
 
 **Returns**  
 
