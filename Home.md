@@ -92,7 +92,7 @@ var zbCore = createZigbeeCore('/dev/ttyACM0', {
 <a name="API_Basic"></a>
 <br />
 *************************************************
-* Basic Methods  
+* [Basic Methods](https://github.com/freebirdjs/freebird-base/blob/master/docs/NetcoreClass.md#netcore-class)  
 
 | Method       | Description                                                                            |  
 |--------------|----------------------------------------------------------------------------------------|  
@@ -107,7 +107,7 @@ var zbCore = createZigbeeCore('/dev/ttyACM0', {
 <a name="API_Net"></a>
 <br />
 *************************************************
-* Network Management  
+* [Network Management](https://github.com/freebirdjs/freebird-base/blob/master/docs/NetcoreClass.md#netcore-class)  
 
 | Method         | Description                                                                                      |  
 |----------------|--------------------------------------------------------------------------------------------------|  
