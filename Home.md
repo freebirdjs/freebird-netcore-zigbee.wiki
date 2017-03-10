@@ -74,14 +74,14 @@ The **freebird-netcore-zigbee** module exports a function `createZigbeeCore()` f
 * Create a netcore and name it  
 
 ```js
-var createZigbeeCore= require('freebird-netcore-zigbee');
+var createZigbeeCore = require('freebird-netcore-zigbee');
 var zbCore = createZigbeeCore('/dev/ttyACM0', 'my_zigbee_core');
 ```
 
 * Create a netcore that will start on a specified panId  
 
 ```js
-var createZigbeeCore= require('freebird-netcore-zigbee');
+var createZigbeeCore = require('freebird-netcore-zigbee');
 var zbCore = createZigbeeCore('/dev/ttyACM0', {
     net: {
         panId: 0x1234
